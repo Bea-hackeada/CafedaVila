@@ -1,0 +1,82 @@
+body {
+    background-color: white;
+    margin: 0
+}
+header{
+    background-color: rgb(61, 2, 2);
+    color: aliceblue;
+    padding-top: 10px;
+    margin: 0px;
+}
+.topo{
+   display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 180px; 
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.ali-intens-options {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+button{
+    background-color: rgba(92, 17, 17, 0.89);
+    color:white;
+    border-radius: 20px;
+    border-color: rgba(92, 17, 17, 0.89);
+    border: 20px;
+    padding: 15px;
+    
+}
+.imagem{
+    text-align: right;
+    border-radius: 20px;
+}
+
+.center-card{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: bisque;
+}
+
+
+.segunda{
+    text-align: center;
+    background-color: rgb(230, 202, 165);
+    margin: 0;
+    padding: 20px
+}
+.terceira {
+    text-align: center;
+    background-color: bisque;
+    padding: 20px;
+}
+.ordem{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    min-height: 180px;
+    
+}
+.ultima{
+    text-align: center;
+    background-color: rgb(128, 56, 56);
+    color: aliceblue;
+    margin: 0;
+    padding: 20px;
+}
+footer{
+    text-align: center;
+    color: aliceblue;
+    background-color:  rgb(61, 2, 2);
+    margin-bottom: 20px;
+    padding: 20px;
+    margin: 0px;
+}
