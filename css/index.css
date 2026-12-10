@@ -63,6 +63,7 @@ button{
     justify-content: space-evenly;
     align-items: center;
     min-height: 180px;
+
     
 }
 .ultima{
@@ -79,4 +80,7 @@ footer{
     margin-bottom: 20px;
     padding: 20px;
     margin: 0px;
+}
+img{
+    border-radius: 20px;
 }
